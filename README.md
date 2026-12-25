@@ -16,7 +16,7 @@ you need to escape from it the longer time, survive as long as you can.
 python main.py
 ```
 
-Arrows or WASD to move, Space to restart.
+Arrows or WASD to move Space to restart.
 
 # How to run from the Releases page:
 
