@@ -5,7 +5,8 @@ Snake game on my way.
 # Description
 
 Snake game you are the apple and the snake want to eat you,
-you need to escape from it the longer time, survive as long as you can.
+you need to escape from it there's a count foe the time get the best time.
+its a game based on python
 
 
 ![Apple Run](screenshot.png)
@@ -15,10 +16,9 @@ you need to escape from it the longer time, survive as long as you can.
 ```
 python main.py
 ```
+How to move use the (awsd).
 
-Arrows or WASD to move Space to restart.
-
-# How to run from the Releases page:
+# How to run from the Releases page for windows:
 
 download the `applerun.exe` and run and play.
 
