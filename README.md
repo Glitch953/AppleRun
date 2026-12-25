@@ -1,15 +1,13 @@
 # Apple Run
 
-Snake game on my way.
-
 # Description
 
 Snake game you are the apple and the snake want to eat you,
 you need to escape from it there's a count foe the time get the best time.
-its a game based on python
+its a game based on python, its make us ethe python
 
 
-![Apple Run](screenshot.png)
+(screenshot.png)
 
 # How to run it from cli:
 
@@ -18,7 +16,7 @@ python main.py
 ```
 How to move use the (awsd).
 
-# How to run from the Releases page for windows:
+How to run from the Releases page for windows:
 
 download the `applerun.exe` and run and play.
 
